@@ -10,5 +10,7 @@ int main() {
     cout << "4. Verification & Audit\n";
     cout << "5. Release Management\n";
 
+     cout << "This simple demo for SCM\n";
+    
     return 0;
 }
